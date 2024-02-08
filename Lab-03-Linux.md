@@ -38,6 +38,8 @@
 
 1. who: Displays information about users who are currently logged in.
 
+1. Gerp: Search for words or file
+
 
 ***
 ## Add user account
@@ -50,4 +52,14 @@ Create the user account:
 Set the password for the user:
 **sudo passwd name**
 
+***
+### How to use Gerp 
 
+
+The command used to search for words or files as a pipe ("|") after a command is called **grep**.
+
+For example, if you want to search for a specific word in the output of another command, you can use grep in combination with that command and the pipe operator (|). Here's a basic syntax:
+
+ `command | grep "search_term"`
+
+This command will take the output of command and search for occurrences of "search_term" within that output.
