@@ -38,7 +38,7 @@
 
 1. who: Displays information about users who are currently logged in.
 
-1. Gerp: Search for words or file
+1. Grep: Search for words or file
 
 
 ***
@@ -53,7 +53,7 @@ Set the password for the user:
 **sudo passwd name**
 
 ***
-### How to use Gerp 
+### How to use Grep 
 
 
 The command used to search for words or files as a pipe ("|") after a command is called **grep**.
