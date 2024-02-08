@@ -1,3 +1,27 @@
+
+## **Common Linux directories**
+
+* / - The root directory, where the entire file system hierarchy begins. It contains all other directories and files.
+
+* /bin - Contains essential binaries or executable programs required for basic system operation.
+
+* /usr - Holds user binaries and applications, including their libraries, documentation, and source code. It's typically read-only during normal system operation.
+
+* /etc - Stores system-wide configuration files for various applications and services. It's crucial for system administration. 
+
+* /dev - Contains device files representing system hardware devices, such as hard drives, printers, and input/output devices. These files allow user programs and the kernel to communicate with hardware devices. 
+
+* /var - Holds variable files such as logs, databases, mail, and temporary files. It's where data that changes frequently during system operation is stored. 
+
+* /etc/passwd - contains a list of user accounts in Linux.
+
+***
+1. ls: Shows listing of contents in current directory.
+
+1. tree -L 2 /whatever/whatever...... Shows a tree breakdown of directory.
+
+1. cp: copy files to other directories.
+
 1. chown: Changes the ownership of files or directories.
 
 1. passwd: Allows users to change their passwords.
@@ -13,3 +37,7 @@
 1. visudo: Edits the sudoers file safely.
 
 1. who: Displays information about users who are currently logged in.
+
+
+***
+
