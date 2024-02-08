@@ -40,6 +40,9 @@
 
 1. Grep: Search for words or file
 
+1. man: displays manual for command 
+
+1. w: Shows logged in users
 
 ***
 ## Add user account
@@ -63,3 +66,9 @@ For example, if you want to search for a specific word in the output of another 
  `command | grep "search_term"`
 
 This command will take the output of command and search for occurrences of "search_term" within that output.
+
+***
+## See logged in users
+
+
+To find out who is currently logged into the computer, you can use the w command in the terminal. Simply type w and press Enter. This command displays information about the users currently logged into the system, including their username, terminal session, login time, and more
