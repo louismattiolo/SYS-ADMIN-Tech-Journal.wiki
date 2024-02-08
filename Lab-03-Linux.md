@@ -40,4 +40,14 @@
 
 
 ***
+## Add user account
+
+
+Create the user account:
+**sudo useradd name**
+
+
+Set the password for the user:
+**sudo passwd name**
+
 
