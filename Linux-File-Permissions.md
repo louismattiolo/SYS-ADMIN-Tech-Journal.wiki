@@ -38,4 +38,42 @@ This grants read, write, and execute for the user and group, and only read for o
 Want to change the user owner itself? You can do that with the `chown` command. Similarly, the `chgrp` command can be used to change the group ownership of a file.
 
 
+***
+# Create and modify groups
 
+To add a group in Linux, use the `groupadd` command:
+
+`$ sudo groupadd [GROUPNAME]`
+
+### Rename a group
+
+You can rename a group using `groupmod` with the `--new-name` or `-n` option:
+
+`$ sudo groupmod  -n [NEW_GROUPNAME] [OLD_GROUPNAME]`
+
+You can verify all these changes from the _/etc/group_ file.
+
+### Add and remove users from a group
+
+To add a user to an existing group, you can utilize the `usermod` command. By specifying the group name, you can add a user to the desired group. However, note that when a user is added to a new group, they are automatically removed from their previous groups.
+
+`usermod -G group_name  username`
+
+**!!!!!Command to Add User to Group Without Removing from Existing Groups!!!!!**
+
+`usermod -aG *group_name  *username`
+
+**Command to Add Multiple Users to a Group at once**
+
+`gpasswd -M *username1, *username2, *username3 ...., *usernamen *group_name`
+
+**Deleting a User from a Group**
+
+`gpasswd -d *username1  *group_name`
+
+**Delete a Group**
+
+`groupdel *group_name`
+
+
+***
