@@ -52,5 +52,9 @@ Click New Item, then Security Group, and configure what group you want to see th
 then restart the computer or do `gpupdate /force`
 
 
+Source 
+[https://activedirectorypro.com/map-network-drives-with-group-policy/](https://activedirectorypro.com/map-network-drives-with-group-policy/)
+
+
 
 
