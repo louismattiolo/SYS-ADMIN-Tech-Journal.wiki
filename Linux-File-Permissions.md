@@ -99,5 +99,15 @@ The results produce the three-digit value 744.
 
 
 
+***
+# Quick Linux File Permission commands
+Don't care didn't ask? Then this is perfect for you!
 
-
+| Command  | What it does |
+| ------------- | ------------- |
+| `chmod 777 file`  | Grant read, write and execute permissions for all users to file  |
+| `chmod +x file`  | Grant execute permissions for all users to file  |
+| `chown user file`| Change the owner of file to user. |
+| `chgrp group2 file` | Change the group to which file belongs to group2|
+| `id`| Gets your user and group id |
+| `groups`| Find all groups that you belong to|
